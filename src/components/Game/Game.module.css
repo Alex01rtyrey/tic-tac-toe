@@ -1,0 +1,27 @@
+.game-container {
+  max-width: 360px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  border: 2px solid #333;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 18px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background-color: #555;
+}

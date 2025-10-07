@@ -1,0 +1,7 @@
+.info {
+  font-size: 24px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 15px;
+  min-height: 30px; /* Чтобы статус не прыгал */
+}
